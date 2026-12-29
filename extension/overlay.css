@@ -1,0 +1,15 @@
+#rad-ring, #rad-preview { position: fixed; pointer-events: none; z-index: 2147483000; display: none; }
+#rad-ring { border: 3px solid #ffd45e; border-radius: 8px; box-shadow: 0 0 0 2px #000a, 0 0 18px 4px #ffd45eaa; }
+#rad-ring.rad-pay { border-color: #6ff0b0; box-shadow: 0 0 0 2px #000a, 0 0 18px 4px #6ff0b0aa; }
+#rad-preview { top: 12px; width: min(300px, 26vw); padding: 8px; border-radius: 12px; background: #09111ef2; color: #e8f3ff; font: 600 15px/1.35 system-ui, sans-serif; text-align: center; }
+#rad-preview img { display: block; width: 100%; max-height: 68vh; object-fit: contain; border-radius: 10px; margin-bottom: 6px; }
+#rad-preview small { display: block; font-weight: 500; color: #a9bdd2; }
+#rad-ring.rad-move { border-color: #63c7ff; background: #63c7ff22; box-shadow: 0 0 0 2px #000a, 0 0 18px 4px #63c7ffaa; }
+#rad-menu { position: fixed; z-index: 2147483001; display: none; left: 50%; top: 42%; transform: translate(-50%, -50%); width: min(460px, 60vw); padding: 14px; border-radius: 14px; background: #09111ef5; border: 1px solid #63c7ff66; box-shadow: 0 12px 40px #000c; color: #e8f3ff; font: 500 14px/1.35 system-ui, sans-serif; text-align: center; }
+#rad-menu .rad-title { font-size: 17px; font-weight: 700; margin-bottom: 10px; }
+#rad-menu .rad-row { display: flex; gap: 10px; margin-bottom: 10px; }
+#rad-menu .rad-option { position: relative; flex: 1; min-height: 44px; padding: 12px 8px; border: 2px solid #ffffff2e; border-radius: 10px; background: #16233a; cursor: pointer; }
+#rad-menu .rad-option b { display: block; font-size: 16px; }
+#rad-menu .rad-on { border-color: #ffd45e; background: #3a3420; box-shadow: 0 0 14px #ffd45e88; }
+#rad-menu small { color: #a9bdd2; font-size: 13px; }
+#rad-menu kbd { position: absolute; top: 5px; right: 7px; font: 700 11px system-ui, sans-serif; color: #a9bdd2; }
